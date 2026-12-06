@@ -23,4 +23,4 @@ gradio>=6,<7
 shiny>=1.5,<2
 brotli>=1.2.1
 opentelemetry-api>=1.45.2
-filelock>=4.2.1
+filelock>=4.3.0
